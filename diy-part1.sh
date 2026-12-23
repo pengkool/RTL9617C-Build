@@ -27,3 +27,4 @@ git clone https://github.com/eamonxg/luci-app-aurora-config.git package/luci-app
 
 #添加luci-app-airoha-npu
 git clone https://github.com/luanmuc/luci-app-airoha-npu.git package/luci-app-airoha-npu
+git clone https://github.com/destan19/OpenAppFilter.git package/OpenAppFilter
