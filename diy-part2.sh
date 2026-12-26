@@ -15,7 +15,6 @@
 
 # Modify default theme
 
-git clone https://github.com/destan19/OpenAppFilter.git package/OpenAppFilter
 #sed -i 's/luci-theme-bootstrap/luci-theme-argon/g' feeds/luci/collections/luci/Makefile
 
 # Modify hostname
