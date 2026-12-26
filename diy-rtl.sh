@@ -20,4 +20,4 @@ echo 'src-git helloworld https://github.com/fw876/helloworld' >>feeds.conf.defau
 
 # Add luci-theme-vantage
 git clone https://github.com/anothaDev/luci-theme-vantage package/luci-theme-vantage
-
+git clone https://github.com/destan19/OpenAppFilter.git package/OpenAppFilter
